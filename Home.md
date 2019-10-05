@@ -245,5 +245,5 @@ Welcome to the swpp2019-team21 wiki!
 - Aditees who want to report inappropriate Ad requests.
 ---
 ## UI Design
-![image1](src/ui_design_1.jpeg)
+![image1](https://github.com/swsnu/swpp2019-team21/blob/master/sprint1/src/ui_design_1.jpeg)
 ![image2](src/ui_design_2.png)
