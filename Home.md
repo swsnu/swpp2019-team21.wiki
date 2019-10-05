@@ -246,4 +246,4 @@ Welcome to the swpp2019-team21 wiki!
 ---
 ## UI Design
 ![image1](https://github.com/swsnu/swpp2019-team21/blob/master/sprint1/src/ui_design_1.jpeg)
-![image2](src/ui_design_2.png)
+![image2](https://github.com/swsnu/swpp2019-team21/blob/master/sprint1/src/ui_design_2.png)
