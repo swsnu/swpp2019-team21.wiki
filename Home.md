@@ -23,8 +23,8 @@ Welcome to the swpp2019-team21 wiki!
 #### Market Competitors
 - **Sponsor Ads** which is serviced by social media platform itself
     - _e.g. Sponsor-ads of Facebook, Instagram..._
-    - ![nolink](src/insta_sponsored.png)
-    - ![nolink](src/airbnb_sponsored.png)
+    - ![nolink](https://github.com/swsnu/swpp2019-team21/blob/master/sprint1/src/insta_sponsored.png)
+    - ![nolink](https://github.com/swsnu/swpp2019-team21/blob/master/sprint1/src/airbnb_sponsored.png)
 - **Social Influencer Marketing Platform**
     - _e.g. BuzzWeb, BuzzSumo, NinjaOutreach..._
 - **Google Adsense**
@@ -247,3 +247,4 @@ Welcome to the swpp2019-team21 wiki!
 ## UI Design
 ![image1](https://github.com/swsnu/swpp2019-team21/blob/master/sprint1/src/ui_design_1.jpeg)
 ![image2](https://github.com/swsnu/swpp2019-team21/blob/master/sprint1/src/ui_design_2.png)
+![image2](https://github.com/swsnu/swpp2019-team21/blob/master/sprint1/src/UI map.jpg)
