@@ -1,4 +1,4 @@
-# Team 21 - Sprint 1
+# Team 21 - Sprint 1 : Requirements and Specification
 ## Project abstract
  Adit is an advertiser-participant matching platform that implements crowd sourcing system. For convenience, we define advertisers as ‘Aditors’, ad participants as ‘Aditees’. Aditors would post a link which he/she wants to promote, and a number of adults will freely participate in that advertisement with the provided link. Aditors can submit ad requests by setting their own target inflow to promotional sites and advertising duration. Their expenses are calculated based on their target inflow and charged right after submission. Aditees will be given a unique link to evaluate their paticipation and compensated according to their contribution. Inflow rate to the promotional site would be notified to aditors since submission. In case their goal is not achieved after the due date, aditors get refund on the difference between used and paid. Aditees can collect rewards and cash in them with continuous participation, which can contribute to ongoing involvement. On this system anyone can be an advertiser and anything can be advertised, ranging from product promotions to club performance notices. This will also push the limits between advertisers of ads and its participants, suggesting a new paradigm of ‘Advertisement Open For Everyone’.
  
@@ -22,8 +22,8 @@
 #### Market Competitors
 - **Sponsor Ads** which is serviced by social media platform itself
     - _e.g. Sponsor-ads of Facebook, Instagram..._
-    - ![nolink](https://github.com/swsnu/swpp2019-team21/blob/master/sprint1/src/insta_sponsored.png)
-    - ![nolink](https://github.com/swsnu/swpp2019-team21/blob/master/sprint1/src/airbnb_sponsored.png)
+    - ![nolink](/src/sprint1/insta_sponsored.png)
+    - ![nolink](/src/sprint1/airbnb_sponsored.png)
 - **Social Influencer Marketing Platform**
     - _e.g. BuzzWeb, BuzzSumo, NinjaOutreach..._
 - **Google Adsense**
@@ -244,6 +244,6 @@
 - Aditees who want to report inappropriate Ad requests.
 ---
 ## UI Design
-![image1](https://github.com/swsnu/swpp2019-team21/blob/master/sprint1/src/ui_design_1.jpeg)
-![image2](https://github.com/swsnu/swpp2019-team21/blob/master/sprint1/src/ui_design_2.png)
-![image2](https://github.com/swsnu/swpp2019-team21/blob/master/sprint1/src/UI&#32;map.jpg)
+![image1](/src/sprint1/ui_design_1.jpeg)
+![image2](/src/sprint1/ui_design_2.png)
+![image2](/src/sprint1/UI&#32;map.jpg)
