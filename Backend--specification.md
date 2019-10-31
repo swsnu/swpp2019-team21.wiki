@@ -128,11 +128,12 @@ def my_view()
     * Empty
   * Response Json
     * list consisting of json body of all posts
+    * `{ 'id', 'title', 'subtitle', 'thumbnail', 'target_views', 'total_views', 'expiry_date', 'interest_tags' }
   * Action
     * Get all adpost
 * **adpost:POST**
   * Request Json
-    * `{ ‘title’, ‘subtitle’, ‘content’, ‘image’, ‘ad_link’, ‘target_views’,‘total_views’, ‘expire_date’, ‘interest_tags’}`
+    * `{ ‘title’, ‘subtitle’, ‘content’, 'thumbnail‘, 'image’, ‘ad_link’, ‘target_views’,‘total_views’, 'expiry_date', 'interest_tags'}`
   * Response Json
     * Empty(201)
   * Action
@@ -143,7 +144,7 @@ def my_view()
   * Request Json
     * Empty
   * Response Json
-    * `{‘id’, ‘owner_id’, ‘title’, ‘subtitle’, ‘content’, ‘image’, ‘ad_link’, ‘closed’, ‘target_views’, ‘total_views’, ‘upload_date’, ‘expire_date’, ‘interest_tags’}`
+    * `{‘id’, ‘owner_id’, ‘title’, ‘subtitle’, ‘content’, 'thumbnail', ‘image’, ‘ad_link’, ‘closed’, ‘target_views’, ‘total_views’, ‘upload_date’, ‘expire_date’, ‘interest_tags’}`
   * Action
     * Get Adpost by id
   * Restriction
