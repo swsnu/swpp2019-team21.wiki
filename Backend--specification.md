@@ -41,12 +41,15 @@ RESPONSE_CODE = {
   RESPONSE_SUCCESS: 200, # Request was responded successfully
   RESPONSE_CREATED: 201, # Request has created new resources successfully.
   RESPONSE_NOCONTENT: 204, # Request was responded successfully but without any content.
-  RESPONSE_BADREQUEST: 400, # Failed to decode request body or failed to retrieve necessary key-value from json (KeyError).
-  RESPONSE_UNAUTHORIZED: 401, # Request requires authentication. This should be returned if you are requesting without signing in.
-  RESPONSE_FORBIDDEN: 403, # Request is forbidden. This should be returned if your request tries to modify resources of which you are not the owner.
-  RESPONSE_NOTFOUND: 404, # Requested resource is not found.
-  RESPONSE_METHODNOTALLOWED: 405 # Requested URL does not allow the method of the request.
+  RESPONSE_BADREQUEST: 400, # Failed to decode request body or failed to retrieve necessary key-value from json (KeyError). equals to HttpResponseBadRequest(HttpResponse)
+  RESPONSE_UNAUTHORIZED: 401, # Request requires authentication. This should be returned if you are requesting w/o signing in.
+  RESPONSE_FORBIDDEN: 403, # Request is forbidden. This should be returned if your request tries to modify resources of which you are not the owner. equals to HttpResponseForbidden(HttpResponse)
+  RESPONSE_NOTFOUND: 404, # Requested resource is not found. equals to HttpResponseNotFound(HttpResponse)
+  RESPONSE_METHODNOTALLOWED: 405 # Requested URL does not allow the method of the request. equals to HttpResponseNotAllowed(HttpResponse)
 }
+
+
+
 ```
 
 ### Response Failure Code Priority
