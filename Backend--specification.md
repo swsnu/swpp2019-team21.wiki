@@ -80,7 +80,7 @@ def my_view()
 | -------- | ------ | --------------------------------------------------------------------------- | --------------------------------------------------------------- | -------------------------------- | --------------------------------------------------------------- |
 * **signup:POST**
   * Request Json
-    * `{'firstname', 'lastname', 'nickname, 'password', 'email', 'interest_tags}`
+    * `{'first_name', 'last_name', 'nickname, 'password', 'email', 'tags'}`
   * Response Json
     * Empty(201)
   * Action
@@ -183,7 +183,7 @@ def my_view()
   * Response Json
     * `[{'id', 'title', 'subtitle', 'thumbnail'}, ...]`
   * Action
-    * Get a list of adpost which include the given tags
+    * Get a list of adpost which includes the given tag as its tag, sorted by ud, in descending order.
   * Restriction
     * _Default_
 * **adpost_by_popularity:GET**
@@ -192,7 +192,7 @@ def my_view()
   * Response Json
     * `[{'id', 'title', 'subtitle', 'thumbnail'}, ...]`
   * Action
-    * Get a list of adpost which sorted by `views`
+    * Get a list of adpost sorted by `total_views', in descending order
   * Restriction
     * _Default_
 * **adpost_by_recent:GET**
@@ -201,7 +201,7 @@ def my_view()
   * Response Json
     * `[{'id', 'title', 'subtitle', 'thumbnail'}, ...]`
   * Action
-    * Get a list of adpost which sorted by `upload_date`
+    * Get a list of adpost which sorted by `upload_date`, in descending order
   * Restriction
     * _Default_
 * **adpost_by_search:GET**
@@ -210,14 +210,14 @@ def my_view()
   * Response Json
     * `[{'id', 'title', 'subtitle', 'thumbnail'}, ...]`
   * Action
-    * Get a list of adpost which include the given string in `title`, `subtitle`, `content`
+    * Get a list of adpost which include the given string in `title`, `subtitle`, `content`, sorted by id, in descending order
   * Restriction
     * _Default_
 * **adpost_by_usercustom:GET**
   * Request Json
     * Empty
   * Response Json
-    * `{ 'tag1': [{'id', 'title', 'subtitle', 'thumbnail'}, 'tag2': [...], ... ]`
+    * `{ 'tag1': [{'id', 'title', 'subtitle', 'thumbnail'}], 'tag2': [...], ... ]`
   * Action
     * Get a list of adpost which include the given string in `title`, `subtitle`, `content`
   * Restriction
@@ -265,11 +265,11 @@ def my_view()
     * 404 on adreception not exist
 * **tag:POST**
   * Request Json
-    * `{'content'}`
+    * Empty
   * Response Json
-    * `{'tag_id', 'content'}` (201)
+    * `[{'tag_id', 'content', 'usercount', 'postcount'}, ...]` (201)
   * Action
-    * Create tag and success than response 201
+    * Return a list containing all tag data
   * Restriction
     * 401 on user not logged in
     * 400 on decoding failed
