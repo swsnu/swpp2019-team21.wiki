@@ -572,6 +572,16 @@ def my_view()
   - Restriction
     - 410 on adreception is closed
     - 404 on adreception not exist
+- **adreception_Out_redirection:GET**
+  - Request Json
+    - Empty
+  - Response Json
+    - `{'ad_link' : real_link_to_ad_site}` (200)
+  - Action
+    - Get random url by 'api/adreception/redirectto=<str:str>', find matching post, if not closed add # of views and return redirect link.
+  - Restriction
+    - 410 on adreception is closed
+    - 404 on adreception not exist
 - **tag:GET**
   - Request Json
     - Empty
