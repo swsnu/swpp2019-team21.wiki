@@ -563,6 +563,16 @@ def my_view()
   - Restriction
     - 404 on no Adreception
     - 403 on user not permitted
+- **adreception_by_Postid:GET**
+  - Request Json
+    - Empty
+  - Response Json
+    - `{'views', 'unique_link', 'owner_id', 'article_id'}`
+  - Action
+    - Get Adreception by "post", "owner" : if owner is requester and post is same as given id's post, return that reception
+  - Restriction
+    - 404 on no Adreception
+    - 403 on user not permitted
 - **adreception_redirection:GET**
   - Request Json
     - Empty
