@@ -552,6 +552,7 @@ def my_view()
   - Restriction
     - 401 on user not logged in
     - 404 on no adpost correspond to article_id
+    - 403 on already existing reception(same owner && same adpost)
 - **adreception_by_id:GET**
   - Request Json
     - Empty
