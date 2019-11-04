@@ -150,7 +150,7 @@ def my_view()
   - Request Json
     - Empty
   - Response Json
-    - `{‘id’, ‘owner_id’, ‘title’, ‘subtitle’, ‘content’, 'thumbnail', ‘image’, ‘ad_link’, ‘closed’, ‘target_views’, ‘total_views’, ‘upload_date’, ‘expire_date’, ‘interest_tags’}`
+    - `{‘id’, ‘owner_id’, ‘title’, ‘subtitle’, ‘content’, 'thumbnail', ‘image’, ‘ad_link’, ‘closed’, ‘target_views’, ‘total_views’, ‘upload_date’, ‘expire_date’, ‘interest_tags’, 'is_owner'}`
   - Action
     - Get Adpost by id
   - Restriction
