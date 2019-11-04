@@ -16,7 +16,7 @@
 |                 | `/adpost/recent`            | Get adpost list by uploaded time                         | X                      | X                     | X                      |
 |                 | `/adpost/search/:str`       | Get adpost list by string query                          | X                      | X                     | X                      |
 |                 | `/adpost/custom/:userid`    | Get adpost list by interest's tags                       | X                      | X                     | X                      |
-| **Adreception** | `/adpost/:id/adreception`   | Get one's Adreception of the Adpost                      | Create new adreception | X                     | X                      |
+| **Adreception** | `/adreception`   | Get one's Adreception of the Adpost                      | Create new adreception | X                     | X                      |
 |                 | `/adreception/:id`          | Get specified adreception                                | X                      | Increase Ad views     | X                      |
 |                 | `/adreception/:id/visit`    | Icrease Adreceptions' `views`, Redirect to `ùnique_link` | X                      | X                     | X                      |
 | **Tag**         | `/tag`                      | X                                                        | Create new tag         | X                     | X                      |
@@ -250,7 +250,7 @@ def my_view()
     - 404 on no adreception correspond to article_id, user_id
 - **adreception:POST**
   - Request Json
-    - Empty
+    - `{'adpost'}`
   - Response Json
     - `{'views', 'unique_link'}`
   - Action
