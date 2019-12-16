@@ -148,34 +148,15 @@
 - **Triggers**
     - The aditee clicks report button.
 - **Scenario**
-    - Aditee can write some questions through a panel.
-    - When aditee hits submit button, the question will be posted.
+    - Aditee can write some report through a panel.
+    - When aditee hits submit button, the question will be emailed to managers.
 - **Postconditions**
-    - The question that Aditee asked should be posted.
+    - The report should be emailed to managers.
 - **Exceptions**
-    - Either the title or content is empty when the Aditee hits submit button.
+    - The content is empty when the Aditee hits submit button.
 - **Acceptance tests**
-    - Only after filling up all two fields(title, contents) can an aditee post one’s question.
- 
-#### 7. Aditors who want to answer Aditees' question about Ad request - [sprint 6]
-- **Feature name**
-    - Q&A
-- **Actor(s)**
-    - Aditors who wants to answer to questions posted by aditees.
-- **Preconditions**
-    - There are questions for his/her certain ad request.
-- **Triggers**
-    - Aditors clicks ‘Answer’ button.
-- **Scenario**
-    - Aditor can reply to the question through a panel.
-    - When aditor hits submit button, the answer will be posted.
-- **Postconditions**
-    - The answer that aditor made should be posted under related question.
-- **Exceptions**
-    - Contents of one’s reply is empty when the Aditor hits submit button.
-- **Acceptance tests**
-    - Only after filling up contents can an aditor post one’s answer
- 
+    - Only after filling up contents can an aditee post one’s report.
+
 #### 8. Users who want to sign up on _Adit_ - [sprint 2]
 - **Feature name**
     - Sign up
