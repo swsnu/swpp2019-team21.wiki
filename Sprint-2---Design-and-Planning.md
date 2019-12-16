@@ -146,26 +146,34 @@
 
 ### Backend Design
 
-| Model           | API                            | GET                                                     | POST                   | PUT                   | DELETE |
-| --------------- | ------------------------------ | ------------------------------------------------------- | ---------------------- | --------------------- | ------ |
-| **User**        | `/sign-up`                     | X                                                       | Create new user        | X                     | X      |
-|                 | `/sign-in`                     | X                                                       | Log in                 | X                     | X      |
-|                 | `/sign-out`                    | Log out                                                 | X                      | X                     | X      |
-|                 | `/user/:id`                    | Get specific user                                       | X                      | Edit specified user   | X      |
-| **Adpost**      | `/adpost`                      | X                                                       | Create new adpost      | X                     | X      |
-|                 | `/adpost/:id`                  | Get specified adpost                                    | X                      | Edit specified adpost | X      |
-|                 | `/adpost/by-userid/:userid`    | Get adpost list by userid                               | X                      | X                     | X      |
-|                 | `/adpost/by-tag/:tag`          | Get adpost list by tag                                  | X                      | X                     | X      |
-|                 | `/adpost/hottest`              | Get adpost list by popularity                           | X                      | X                     | X      |
-|                 | `/adpost/recent`               | Get adpost list by uploaded time                        | X                      | X                     | X      |
-|                 | `/adpost/search/:str`          | Get adpost list by string query                         | X                      | X                     | X      |
-|                 | `/adpost/custom/:userid`       | Get adpost list by user's tags                          | X                      | X                     | X      |
-| **Adreception** | `/adreception`                 | X                                                       | Create new adreception | X                     | X      |
-|                 | `/adreception/:id`             | Get specified adreception                               | X                      | Increase Ad views     | X      |
-|                 | `/adreception/by-user/:userid` | Get adreception list by user & update close/open adpost | X                      | X                     | X      |
-| **Tag**         | `/tag`                         | X                                                       | Create new tag         | X                     | X      |
-|                 | `/tag/search/:pattern`         | Get list of tags which start with 'pattern'             | X                      | X                     | X      |
-| **Question**    | `/question/:adpostid`          | Get question list by adpost_id                          | Create new question    | X                     | X      |
+| Model           | API                            | GET                                                      | POST                   | PUT                   | DELETE                 |
+| --------------- | ------------------------------ | -------------------------------------------------------- | ---------------------- | --------------------- | ---------------------- |
+| **User**        | `/sign-up`                     | X                                                        | Create new user        | X                     | X                      |
+|                 | `/sign-in`                     | X                                                        | Log in                 | X                     | X                      |
+|                 | `/sign-out`                    | Log out                                                  | X                      | X                     | X                      |
+|                 | `/user`                        | Get info about logged in user                            | X                      | Edit specified user   | X                      |
+|                 | `/user/point`                  | X                                                        | X                      | Update user point     | X                      |
+|                 | `/user/pw`                     | X                                                        | X                      | Change password       | X                      |
+| **Adpost**      | `/adpost`                      | Get all Adpost                                           | Create new adpost      | X                     | X                      |
+|                 | `/adpost/:id`                  | Get specified adpost                                     | X                      | Edit specified adpost | Delete specifid Adpost |
+|                 | `/adpost/by-userid/:userid`    | Get adpost list by userid                                | X                      | X                     | X                      |
+|                 | `/adpost/by-userid/:partid`    | Get adpost list by userid(which user participating)      | X                      | X                     | X                      |
+|                 | `/adpost/by-tag/:tag`          | Get adpost list by tag                                   | X                      | X                     | X                      |
+|                 | `/adpost/hottest`              | Get adpost list by popularity                            | X                      | X                     | X                      |
+|                 | `/adpost/recent`               | Get adpost list by uploaded time                         | X                      | X                     | X                      |
+|                 | `/adpost/search/:str`          | Get adpost list by string query                          | X                      | X                     | X                      |
+|                 | `/adpost/custom`               | Get adpost list by interest's tags                       | X                      | X                     | X                      |
+| **Adreception** | `/adreception`                 | Get one's Adreception of the Adpost                      | Create new adreception | X                     | X                      |
+|                 | `/adreception/:id`             | Get specified adreception                                | X                      | Increase Ad views     | X                      |
+|                 | `/adreception/by-post/:id`     | Get adreception which included in post with given id     | X                      | X                     | X                      |
+|                 | `/adreception/redirect/:id`    | Get ad link which correspond to adreception id           | X                      | X                     | X                      |
+|                 | `/adreception/redirectto=:str` | Icrease Adreceptions' `views`, Redirect to `ùnique_link` | X                      | X                     | X                      |
+| **Tag**         | `/tag`                         | X                                                        | Create new tag         | X                     | X                      |
+|                 | `/tag/search/:pattern`         | Get list of tags which start with 'pattern'              | X                      | X                     | X                      |
+|                 | `/tag/add`                     | X                                                        | Add tag                | X                     | X                      |
+|                 | `/tag/recommend/by-user`       | Get list of tags which recommended to user               | X                      | X                     | X                      |
+|                 | `/tag/recommend/by-recent`     | Get list of tags which added recently                    | X                      | X                     | X                      |
+| **Report**      | `/report`                      | X                                                        | Send report to admin   | X                     | X                      |
 
 ---
 
