@@ -120,7 +120,7 @@
     - After aditor changing title, contents, and images, none of the three should be an empty field in order to post modifications.
     - Only the person who submitted the ad request can access to modification page of that request.
  
-#### 5. Aditors who want to get a refund on the ramaining views - [sprint 5]
+#### 5. Aditors who want to get a refund on the remaining views - [sprint 5]
 - **Feature name**
     - Point refund
 - **Actor(s)**
@@ -140,13 +140,13 @@
  
 #### 6. Aditees who have questions about  particular Ad request - [sprint 6]
 - **Feature name**
-    - Q&A
+    - Report
 - **Actor(s)**
     - Aditees who have questions of certain ad request.
 - **Preconditions**
     - The aditee should be registerd in.
 - **Triggers**
-    - The aditee clicks Q&A section.
+    - The aditee clicks report button.
 - **Scenario**
     - Aditee can write some questions through a panel.
     - When aditee hits submit button, the question will be posted.
