@@ -140,9 +140,6 @@
 
   - `confirmChargeHandler`: when ‘confirm-charge-button’ is clicked, it provides pop-up to help users’ payment.
 
-- **QnA**
-  - `leaveReplyHandler`: when ‘leave-reply-button’ is clicked, it posts qna to `/backend/question` and redirects users to **Post Detail**.
-
 #### Front-end Relation
 
 ![Front-end Relation Diagram](src/sprint2/frontend_relation_diagram.jpg)
